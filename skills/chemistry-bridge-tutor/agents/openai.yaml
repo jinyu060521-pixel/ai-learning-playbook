@@ -1,0 +1,4 @@
+interface:
+  display_name: "高中衔接化学教练"
+  short_description: "从高中基础逐层讲懂大学化学，并结合课件、作业和真题训练"
+  default_prompt: "使用 $chemistry-bridge-tutor 继续教我这部分化学；先判断我卡在哪一层，再用短步骤讲解并出一道有区分度的自测题。"
